@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2baf70d1-42bb-4437-b551-e5fed5a87abe",
+    "title": "Castle in the Sky",
+    "description": "The orphan Sheeta inherited a mysterious crystal that links her to the mythical sky-kingdom of Laputa.",
+    "director": "Hayao Miyazaki",
+    "producer": "Isao Takahata",
+    "release_date": "1986",
+    "rt_score": "95",
+    "image": "https://image.tmdb.org/t/p/w500/np2C4bY3nrlrZjfnAj8ztOwkpF.jpg"
+  },
+  {
+    "id": "12cfb892-aac0-4c5b-94af-521852e46d6a",
+    "title": "Grave of the Fireflies",
+    "description": "In the final months of World War II, a boy and his sister struggle to survive in Japan.",
+    "director": "Isao Takahata",
+    "producer": "Toru Hara",
+    "release_date": "1988",
+    "rt_score": "97",
+    "image": "https://image.tmdb.org/t/p/w500/qG3RYlIVpTYclR9TYIsy8p7m7AT.jpg"
+  },
+  {
+    "id": "58611129-2dbc-4a81-a72f-77ddfc1b1b49",
+    "title": "My Neighbor Totoro",
+    "description": "Two girls move to the countryside and discover magical creatures in the nearby forest.",
+    "director": "Hayao Miyazaki",
+    "producer": "Toru Hara",
+    "release_date": "1988",
+    "rt_score": "93",
+    "image": "https://image.tmdb.org/t/p/w500/rq8a9P1Lu6XjptZxh7XipWq3QXg.jpg"
+  }
+]
